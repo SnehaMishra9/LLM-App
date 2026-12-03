@@ -1,0 +1,4 @@
+Python
+Google Gemini 3.5 Flash Lite 
+PyPDF2
+Google Colab
